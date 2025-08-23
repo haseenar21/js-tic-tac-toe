@@ -20,8 +20,6 @@ Two players can play against each other, taking turns placing X and O on a 3x3 g
 - CSS  
 - JavaScript  
 
-## Live Demo: https://haseenar21.github.io/js-tic-tac-toe/
-
 ---
 ✨ Created as a fun beginner project to practice JavaScript.
 
